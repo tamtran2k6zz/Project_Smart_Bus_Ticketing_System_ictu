@@ -4,7 +4,7 @@
   "description": "Smart Bus Ticketing System - Backend API",
   "author": "N5 Innovators",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "demo:api": "npm run build && node scripts/demo-api.cjs",
     "build": "tsc -p tsconfig.express.json",

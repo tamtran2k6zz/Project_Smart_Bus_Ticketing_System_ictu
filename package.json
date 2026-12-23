@@ -2,6 +2,7 @@
   "name": "smart-bus-ticketing",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "npm --prefix backend run start:express",
     "build": "npm run build:backend && npm run build:frontend",
